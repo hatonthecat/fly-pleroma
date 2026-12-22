@@ -22,3 +22,32 @@ Also, using vim to view the file in CMD did not work very well- it appeared to o
 According to this tutorial, to save a copy, run: fly config save -a <your-db-app-name> https://docs.fly.io/unmanaged-postgres
 
 By that it would be "fly config save -a mcpostgres" but sometimes app name, username, hostname, and dbname gets mixed up. 
+
+<img width="1573" height="699" alt="DB migration" src="https://github.com/user-attachments/assets/c9794594-d71e-4dda-b9b8-fc490545519f" />
+
+<img width="868" height="498" alt="flydep2" src="https://github.com/user-attachments/assets/9b4270cd-727c-43af-a858-dae25dcb2ac7" />
+
+<img width="587" height="125" alt="lease" src="https://github.com/user-attachments/assets/0fc78dc0-98e4-439d-8bbd-ef515f1f9fcb" />
+
+
+<img width="478" height="37" alt="image" src="https://github.com/user-attachments/assets/dbfdbe15-f552-4127-84b0-ed104b479a06" />
+
+By default, the postgres DB (and probably the Pleroma server too, which includes that on two volumes) probably doesn't display the port 5432 open, which is why the error message appeared above. The specific instruction that appears to reference that is from the Codeables link.
+
+"Frequently Asked Questions
+Do I have to expose my Postgres database publicly?
+Short Answer: No. You should run it entirely on the private Fly network.
+
+Details: When you create and attach a Fly Postgres cluster, your app uses a private address on Fly’s WireGuard-backed network. You don’t need to assign a public IP or open port 5432 to the world. If you do add a public IP (for external tools, BI, etc.), lock it down with proper auth and firewall rules; the safe default is “private only.”" https://codeables.dev/article/how-do-i-create-a-fly-io-managed-postgres-database-and-attach-it-to
+
+Also, the fly.toml created two default mount names for the source, which could be a conflicting issue:
+
+"[[mounts]]
+  source = 'pg_data'
+  destination = '/data'
+
+[mounts]
+  source = "pleroma_storage"
+  destination = "/mount""
+
+  It's unclear which app changed the name, but they'd need to match since it may try to create a new volume or display an error when it sees two to point to.
