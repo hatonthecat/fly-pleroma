@@ -24,7 +24,10 @@ primary_region = 'yyz'
 
 [env]
   PLEROMA_CONFIG_PATH = "/mount/config/config.exs"
+  START_PLEROMA = "1"
 
 [mounts]
   source = "pleroma_storage"
   destination = "/mount"
+
+  
