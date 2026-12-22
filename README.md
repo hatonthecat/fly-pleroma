@@ -13,3 +13,12 @@ https://codeables.dev/article/how-do-i-create-a-fly-io-managed-postgres-database
 
 added storage (in addition to postgres db that I named mcpostgres) :
 <img width="1236" height="244" alt="image" src="https://github.com/user-attachments/assets/6ae70d32-7237-444b-b794-871026858eba" />
+
+Setting up the config file is trickier than it appears- one can keep a copy on the server of the config file, as an option appeared but I need to refer to this documentation: 
+<img width="1437" height="585" alt="image" src="https://github.com/user-attachments/assets/d8e3bd02-cc58-4392-b3b9-59d4acb6c6ba" />
+
+Also, using vim to view the file in CMD did not work very well- it appeared to open a blank file with poor navigation. "i" did not help. 
+
+According to this tutorial, to save a copy, run: fly config save -a <your-db-app-name> https://docs.fly.io/unmanaged-postgres
+
+By that it would be "fly config save -a mcpostgres" but sometimes app name, username, hostname, and dbname gets mixed up. 
