@@ -21,3 +21,10 @@ primary_region = 'yyz'
   cpu_kind = 'shared'
   cpus = 1
   memory_mb = 256
+
+[env]
+  PLEROMA_CONFIG_PATH = "/mount/config/config.exs"
+
+[mounts]
+  source = "pleroma_storage"
+  destination = "/mount"
