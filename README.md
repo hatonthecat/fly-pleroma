@@ -67,6 +67,10 @@ Also, the fly.toml created two default mount names for the source, which could b
 
   https://en.wikipedia.org/wiki/Verbose_mode
 
-  I was trained as a (biological) scientist- knowing what works and what doesn't relies on the scentific method. If a tutorial can't be reproduced, isn't computer science- although I realize that isn't the goal of most product development or delivery.
+  I was trained as a (biological) scientist- where knowing what works and what doesn't - relies on the scientific method. If a tutorial can't be reproduced, isn't computer science- although I realize that isn't the goal of most product development or delivery.
 
 Not a criticism of the largely helpful tutorial, but there is largely unmet computer educational resource that could be developed if it could explicitly describe nearly every possible location an instruction refers to- which directory, which variables, whenever something is being typed, so that it's not referring to obsolete database names or addresses.
+
+My approach to software development is pretty straightforward: the cosmic world has left, in its will plenty of mysteries, such that optimizing systems for X or Y should not require de-prioritize artificial demystification. When systems are first built- chips, their OSes and software, many unpredictable bugs exist. But over time some of these quirks can be diagnosed, leading to more predictable systems. By continuously migrating to new hardware and software, that demystification process gets interrupted, and the process begins anew. A surprising amount of reproducibility and determinism may be preserved across architectures such as x86 and ARM, but I do not think that some of the VMs' bugs (if any) should be ignored when developing better software. Pleroma might be a relatively simple server compared to Mastodon, but even some users have described its learning curve as steep: https://news.ycombinator.com/item?id=37598253
+
+What better way to create a Fediverse than to have a simple to learn tutorial?
