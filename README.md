@@ -51,3 +51,10 @@ Also, the fly.toml created two default mount names for the source, which could b
   destination = "/mount""
 
   It's unclear which app changed the name, but they'd need to match since it may try to create a new volume or display an error when it sees two to point to.
+
+  12-22-2026- 4:38pm
+  ---
+
+  I got a little further- in linux/Ubuntu I was able to load the editor and add "ssl: false and socket_options: [:inet6]" under Pleroma.Repo, although saving the document may have rendered an error. 
+
+  Also, when it asks whether to add a listening port, it seems you have to add 0.0.0.0:5432 & 0.0.0.0:5433, not just 0.0.0.0, as I got an error saying it wasn't able to reach it without adding that. 
