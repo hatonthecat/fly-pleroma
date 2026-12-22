@@ -58,3 +58,15 @@ Also, the fly.toml created two default mount names for the source, which could b
   I got a little further- in linux/Ubuntu I was able to load the editor and add "ssl: false and socket_options: [:inet6]" under Pleroma.Repo, although saving the document may have rendered an error. 
 
   Also, when it asks whether to add a listening port, it seems you have to add 0.0.0.0:5432 & 0.0.0.0:5433, not just 0.0.0.0, as I got an error saying it wasn't able to reach it without adding that. 
+
+  I doubt some of these errors are due to Firecracker, but I tend to prefer verbose mode when debugging and writing tutorials. There are just too many variables, that adding the wrong port to the wrong place is not a trivial error- they are very important details that have little explanation on how to add.
+
+  https://trigger.dev/blog/deterministic-firecracker-vms
+
+  https://fly.io/learn/firecracker-vm/
+
+  https://en.wikipedia.org/wiki/Verbose_mode
+
+  I was trained as a (biological) scientist- knowing what works and what doesn't relies on the scentific method. If a tutorial can't be reproduced, isn't computer science- although I realize that isn't the goal of most product development or delivery.
+
+Not a criticism of the largely helpful tutorial, but there is largely unmet computer educational resource that could be developed if it could explicitly describe nearly every possible location an instruction refers to- which directory, which variables, whenever something is being typed, so that it's not referring to obsolete database names or addresses.
